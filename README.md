@@ -24,6 +24,6 @@ Busco minha primeira oportunidade de estágio em desenvolvimento de software, co
 
 ### 📫 Contato
 
-- LinkedIn: [Adicione seu LinkedIn]
+- LinkedIn: https://www.linkedin.com/in/vitória-evangelista-28b5b9334?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 - E-mail: ve962216@gmail.com
 - GitHub: [@vitoriaevang06-tech](https://github.com/vitoriaevang06-tech)
