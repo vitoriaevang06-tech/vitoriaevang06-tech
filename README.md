@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá! Eu sou a Vitória 👋
 
-<!--
-**vitoriaevang06-tech/vitoriaevang06-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas na FATEC Praia Grande.
 
-Here are some ideas to get you started:
+💻 Tenho interesse em Desenvolvimento de Software, Engenharia de Software e Inteligência Artificial.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologias e ferramentas
+
+- **Linguagens:** Java, JavaScript, SQL e Python (em aprendizado).
+- **Desenvolvimento:** Spring Boot, React, Laravel e Next.js.
+- **Banco de dados:** MySQL e Prisma.
+- **Ferramentas:** Git, GitHub, VS Code e Postman.
+
+### 📚 Atualmente estudando
+
+- Desenvolvimento de APIs REST.
+- Programação Orientada a Objetos.
+- Estrutura de dados e lógica de programação.
+- Python e Inteligência Artificial.
+
+### 🎯 Objetivo
+
+Busco minha primeira oportunidade de estágio em desenvolvimento de software, com o objetivo de aplicar meus conhecimentos, aprender com profissionais experientes e contribuir para a construção de soluções tecnológicas.
+
+### 📫 Contato
+
+- LinkedIn: [Adicione seu LinkedIn]
+- E-mail: ve962216@gmail.com
+- GitHub: [@vitoriaevang06-tech](https://github.com/vitoriaevang06-tech)
